@@ -11,10 +11,6 @@ Best result I got with the turbo LORA 4 step. COmfyUI template is really bad, it
 
 # Models
 
-# Model Links
-
-Update ComfyUI first: MOSS-Image and the core nodes used here are recent. Download into these folders:
-
 ## Diffusion Model
 
 - [Moss_INT8CR_5G0.safetensor](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors)
@@ -26,7 +22,8 @@ Update ComfyUI first: MOSS-Image and the core nodes used here are recent. Downlo
 
 ## CLIP (CLIP + PROMT ENCHANCER)
 
-- [qwen3.5_9b_w4a8_gptq.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors)
+- [Qwen35_9B_W4A8_7G2.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors)
+- [Qwen35_9B_INT8CR_9G5.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_int8_convrot.safetensors)
 
 ## VAE
 
@@ -39,6 +36,9 @@ Update ComfyUI first: MOSS-Image and the core nodes used here are recent. Downlo
 |-|-|-|-|-|-|-|
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
+| INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | 14.08 / 9.98 | - | |
+
+no difference between VAE and VAE small?
 
 # ComfyUI Template
 
