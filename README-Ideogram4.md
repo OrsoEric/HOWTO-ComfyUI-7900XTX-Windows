@@ -2,10 +2,16 @@
 
 | | FP32 Safetensor | BF16 Safetensor | FP8 Saferensor | INT8 Safetensor | Q8 GGUF | Q4 GGUF |
 | - | - | - | - | - | - | - |
-| CLIP | . | . | [Qwen3VL 8B (10.4GB)](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | . | . | . |
-| Model 1 | . | . | [Ideogram4 (9.1GB)](https://huggingface.co/Comfy-Org/Ideogram-4/resolve/main/diffusion_models/ideogram4_fp8_scaled.safetensors) | . | . | . |
+| CLIP | . | . | [Qwen3VL 8B FP8 (10.4GB)](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | . | . | . |
+| Model 1 | . | . | [Ideogram4 FP8 (9.1GB)](https://huggingface.co/Comfy-Org/Ideogram-4/resolve/main/diffusion_models/ideogram4_fp8_scaled.safetensors) | . | . | . |
 | Model 2 | . | . | [Ideogram4U (9.1GB)](https://huggingface.co/Comfy-Org/Ideogram-4/resolve/main/diffusion_models/ideogram4_unconditional_fp8_scaled.safetensors) | . | . | . |
 | VAE | [Flux2 FP32 (336MB)](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors) | . | . | . | . | . |
+
+
+| MODEL | CLIP | VAE | LoRa | Prompt Enchancer First [s] / Repeat [s]| No Prompt Enchancer First [s] / Repeat [s] | NOTE |
+|-|-|-|-|-|-|-|
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 175 | - / 103 | Unstable model, needs json bboxes and a large number of them to work |
+
 
 ## Model Links
 **text_encoders**

@@ -1,0 +1,42 @@
+# Moss Image
+
+It's a slightly unstable model.
+
+It needs a long prompt to work well, short prompts result in bad generation.
+
+It uses Qwen 3.5 so CLIP is strong
+
+Best result I got with the turbo LORA 4 step. COmfyUI template is really bad, it barely works
+
+
+# Models
+
+# Model Links
+
+Update ComfyUI first: MOSS-Image and the core nodes used here are recent. Download into these folders:
+
+## Diffusion Model
+
+- [Moss_INT8CR_5G0.safetensor](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_int8_convrot.safetensors)
+- [moss_image_sft_bf16.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/diffusion_models/moss_image_sft_bf16.safetensors)
+
+## LORA
+
+- [Moss_lvladikov_4step_580M.safetensor](https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA/resolve/main/moss_sft_4step_rank_64_lora_comfyui.safetensors)
+
+## CLIP (CLIP + PROMT ENCHANCER)
+
+- [qwen3.5_9b_w4a8_gptq.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/text_encoders/qwen3.5_9b_w4a8_gptq.safetensors)
+
+## VAE
+
+- [Flux2_small_vae_FP32_250M.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors)
+- [Flux2_vae_FP32_336M.safetensors](https://huggingface.co/Comfy-Org/MOSS-Image/resolve/main/vae/flux2-vae_small.safetensors)
+
+# Execution Time
+
+| MODEL | CLIP | VAE | LoRa | Prompt Enchancer First [s] / Repeat [s]| No Prompt Enchancer First [s] / Repeat [s] | NOTE |
+|-|-|-|-|-|-|-|
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
+

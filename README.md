@@ -259,14 +259,10 @@ Qwen Edit 2511 Relies on an older Qwen 2.5 LLM as CLIP
 
 ![](/images/Krea2/Krea2%20(1).jpg)
 
-| | FP32 Saferensor | BF16 Safetensor | FP8 Saferensor | INT8 Safetensor | Q8 GGUF | Q2 GGUF |
-| - | - | - | - | - | - | - |
-| Model  | . | . | [Krea Turbo FP8 12.8 GB](https://huggingface.co/Abiray/Krea-2-Turbo-FP8-NVFP4/resolve/main/krea2_turbo_fp8_scaled.safetensors?download=true) | . | . | [Krea 2 Turbo 4.55 GB](https://huggingface.co/vantagewithai/Krea-2-Turbo-GGUF/resolve/800cc2c83658fdb0fcb33577d546143dc42cb5bb/krea2_turbo-Q2_K.gguf?download=true) |
-| [CLIP](https://huggingface.co/Comfy-Org/Qwen3-VL/tree/main/text_encoders) | . | . | [Qwen 3 VL 4B 5.1 GB](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/8bb77f7ad334bc594cd68c0c48e868abd1e0f719/text_encoders/qwen3vl_4b_fp8_scaled.safetensors) | . | . | . |
-| VAE | [Wan 2.1 VAE 508 MB](https://huggingface.co/Kijai/WanVideo_comfy/blob/main/Wan2_1_VAE_fp32.safetensors) | [Qwen Image VAE 254 MB](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/blob/main/split_files/vae/qwen_image_vae.safetensors) | . | . | . | . |
-
-- txt2img: 
-- clip-img2img
+| MODEL | CLIP | VAE | First Load [s] | Second Repeat [s] | Third Change Prompt [s] | NOTE |
+|-|-|-|-|-|-|-|
+| FP8 SAFETENSOR | FP8 SAFETENSOR | SAFETENSOR | 39.96 | 28.37 | 29.84 | |
+| Q4 GGUF | FP8 SAFETENSOR | SAFETENSOR | 35.19s | 30.38 | 32.75 | |
 
 ### [>>>Krea 2 Workflows<<<](/README-Krea2.md)
 
@@ -274,14 +270,22 @@ Qwen Edit 2511 Relies on an older Qwen 2.5 LLM as CLIP
 
 ![](/images/Ideogram4/Ideogram4%20(5).jpg)
 
-| | FP32 Safetensor | BF16 Safetensor | FP8 Saferensor | INT8 Safetensor | Q8 GGUF | Q4 GGUF |
-| - | - | - | - | - | - | - |
-| CLIP | . | . | [Qwen3VL 8B (10.4GB)](https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_fp8_scaled.safetensors) | . | . | . |
-| Model 1 | . | . | [Ideogram4 (9.1GB)](https://huggingface.co/Comfy-Org/Ideogram-4/resolve/main/diffusion_models/ideogram4_fp8_scaled.safetensors) | . | . | . |
-| Model 2 | . | . | [Ideogram4U (9.1GB)](https://huggingface.co/Comfy-Org/Ideogram-4/resolve/main/diffusion_models/ideogram4_unconditional_fp8_scaled.safetensors) | . | . | . |
-| VAE | [Flux2 FP32 (336MB)](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors) | . | . | . | . | . |
+| MODEL | CLIP | VAE | LoRa | Prompt Enchancer First [s] / Repeat [s]| No Prompt Enchancer First [s] / Repeat [s] | NOTE |
+|-|-|-|-|-|-|-|
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 175.77 | - / 103.86 | Unstable model, needs json bboxes and a large number of them to work |
 
 ### [>>>Ideogram4 Workflows<<<](/README-Ideogram4.md)
+
+## [Moss](https://huggingface.co/Comfy-Org/MOSS-Image)
+
+![](/images/Moss%20Image/Moss_Turbo.png)
+
+| MODEL | CLIP | VAE | LoRa | Prompt Enchancer First [s] / Repeat [s]| No Prompt Enchancer First [s] / Repeat [s] | NOTE |
+|-|-|-|-|-|-|-|
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
+| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
+
+### [>>>Moss Image Workflows<<<](/README-Moss.md)
 
 ## Minimax 3 Music
 
