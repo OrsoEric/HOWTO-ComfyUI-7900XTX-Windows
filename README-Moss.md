@@ -65,5 +65,11 @@ It has very good prompt adherence thanks to Qwen 3.5 as clip, generation is fair
 
 ![](/images/Moss%20Image/Moss_Turbo.png)
 
+# BF16 CLIP
+
+makes more accurate finer details
+
+![](/images/Moss%20Image/Moss%20BF16.jpg)
+
 # TODO
 
