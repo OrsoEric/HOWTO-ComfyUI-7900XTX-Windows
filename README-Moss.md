@@ -40,3 +40,29 @@ Update ComfyUI first: MOSS-Image and the core nodes used here are recent. Downlo
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
 
+# ComfyUI Template
+
+Pretty bad. It's unstable with sampler and scheduler. It's around same speed as Krea 2.
+
+![](/workflow-png/Moss-txt2img-int8cr-bad.png)
+
+Short prompts cause many artefacts, most obvious is split image on wide aspect ratio, and generally unble to follow the short ptompt and a tendency to ignore style and default to anime
+
+![](/images/Moss%20Image/ComfyUI_temp_nfdqa_00004_.png)
+
+# [Turbo Lora ](https://huggingface.co/lvladikov/MOSS-SFT-Distill-4step-LoRA) 
+
+This works very well. Better sampler and scheduler and more stable. Very fast, diffuses in 3.5s on repeat without prompt enchancer on 7900XTX.
+
+![](/workflow-png/Moss-Turbo-TXT2IMG.png)
+
+Key to make this model work is to make long prompts.
+
+It has very good prompt adherence thanks to Qwen 3.5 as clip, generation is fairly varied vcarying seed, with varying degree of quality
+
+![](/images/Moss%20Image/Moss.jpg)
+
+![](/images/Moss%20Image/Moss_Turbo.png)
+
+# TODO
+
