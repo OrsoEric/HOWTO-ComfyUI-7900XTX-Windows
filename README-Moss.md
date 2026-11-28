@@ -36,7 +36,8 @@ Best result I got with the turbo LORA 4 step. COmfyUI template is really bad, it
 |-|-|-|-|-|-|-|
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
 | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
-| INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | 14.08 / 9.98 | - | |
+| INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | 14.08 / 9.98 | - | changed CLIP quant, little effect |
+| BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 20.21 | - / 9.86 | huge difference in anatomy of hands |
 
 no difference between VAE and VAE small?
 
