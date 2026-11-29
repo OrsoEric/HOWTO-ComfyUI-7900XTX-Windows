@@ -16,11 +16,14 @@
 | MIOPEN_FIND_MODE=2 --disable-smart-memory --use-pytorch-cross-attention | 47.31 | 28.19  | 31.04 | 20.4GB |  no crash |
 
 
-| MODEL | CLIP | VAE | First Load [s] | Second Repeat [s] | Third Change Prompt [s] | NOTE |
-|-|-|-|-|-|-|-|
-| FP8 SAFETENSOR | FP8 SAFETENSOR | SAFETENSOR | 39.96 | 28.37 | 29.84 | |
-| Q4 GGUF | FP8 SAFETENSOR | SAFETENSOR | 35.19s | 30.38 | 32.75 | |
-| Q4 GGUF | FP8 SAFETENSOR | SAFETENSOR | N.A. | N.A. | N.A. | mismatch dimensions? |
+| RUNTIME | MODEL | CLIP | VAE | First Load [s] | Second Repeat [s] | Third Change Prompt [s] | NOTE |
+|-|-|-|-|-|-|-|-|
+| ROCm 7.2 | FP8 SAFETENSOR | FP8 SAFETENSOR | BF16 SAFETENSOR | 39.96 | 28.37 | 29.84 | |
+| ROCm 7.2 | Q4 GGUF | FP8 SAFETENSOR | BF16 SAFETENSOR | 35.19s | 30.38 | 32.75 | |
+| ROCm 7.2 | Q4 GGUF | FP8 SAFETENSOR | BF16 SAFETENSOR | N.A. | N.A. | N.A. | mismatch dimensions? |
+| ROCm 10.2 | FP8 SAFETENSOR | FP8 SAFETENSOR | BF16 SAFETENSOR | 36.79 | 23.93 | - | |
+| ROCm 10.2 | INT8 SAFETENSOR | FP8 SAFETENSOR | BF16 SAFETENSOR | 30.08 |  20.15 | - | - |
+| ROCm 10.2 | INT8 CONVROT SAFETENSOR | FP8 SAFETENSOR | BF16 SAFETENSOR | - | - | - | FAIL TO RUN|
 
 #### GGUF
 

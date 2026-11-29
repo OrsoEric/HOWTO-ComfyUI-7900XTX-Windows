@@ -34,6 +34,3 @@ There are wheels for [ROCm 10](https://stable.repo.amd.com/rocm/core/whl-next/ro
 
 [>>Logs<<](/logs/2026-11-29%20ROCm%2010.md)
 
-```
-
-```
