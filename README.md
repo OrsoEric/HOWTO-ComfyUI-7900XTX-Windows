@@ -198,6 +198,12 @@ Some models support control nets, that allow to guide the diffusion according to
 
 ---
 
+# Diffusion Parameters
+
+## [Scheduler - Sigmas](/README-Sigmas.md)
+
+It's a vector of integer length STEP+1 with the denoise at each step. Usually a cosine shape starting at 1 (full noise), decaying slowly then quickly to non zero value (little noise added)
+
 # WORKFLOWS
 
 
@@ -286,8 +292,9 @@ Qwen Edit 2511 Relies on an older Qwen 2.5 LLM as CLIP
 | [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | - | 10.74 | 11.64 | 3.49 | |
 | [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | 14.08 | 9.98 | - | - | |
 | [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | - | 20.21 | - | 9.86 | improves finer details and hand details |
+| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | - (25 step) | - | - | 51.58 | 30.61 |  |
 | [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | 21.21 | 13.09 | - | 5.29 |  |
-| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 240M FP32 SAFETENSOR | 4STEP | 16.52 | 10.73 | - | 3.36 |  |
+| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | INT8CR CONVROT SAFETENSOR | W4A8 CONVROT SAFETENSOR | 240M FP32 SAFETENSOR | 4STEP | 16.52 | 10.73 | - | 3.36 |  |
 
 ### [>>>Moss Image Workflows<<<](/README-Moss.md)
 

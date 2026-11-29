@@ -71,5 +71,64 @@ makes more accurate finer details
 
 ![](/images/Moss%20Image/Moss%20BF16.jpg)
 
+
+# Performance ROCm 10.2
+
+| Model | Steps | Time |
+|-|-|-|
+| INT8 CR | 8 | 6.8 |
+| INT8 CR | 6 | 5.32 |
+| INT8 CR | 4 | 4.98 |
+| BF16 | 8 | 9.09 |
+| BF16 | 6 | 7.76 |
+| BF16 | 4 | 5.84 |
+
+# LORA STEP
+
+Modified the workflow to have a standard scheduler. It was cosine anyway so simple it's good.
+
+You can decrease Turbo LORA strength and increase STEP to cook the image better at same seed.
+
+CFG also works.
+
+Added negative prompts
+
+Changing the LORA will slightly change the image, increase step will change image little sinche it's the tail end of the denoise value of the scheduler
+
+## INT8 CR
+
+### LORA = 1.0 Steps = 4 Time = 4.98s
+
+![](images/Moss%20Image/Moss%20LORA%2010%20S4.jpg)
+
+### LORA = 1.0 Steps = 6 Time = 5.32s
+
+![](images/Moss%20Image/Moss%20LORA%2010%20S6.jpg)
+
+### LORA = 0.75 Steps = 6
+
+![](images/Moss%20Image/Moss%20LORA%20075%20S6.jpg)
+
+### LORA = 0.75 Steps = 8 Time = 6.80s
+
+![](images/Moss%20Image/Moss%20LORA%20075%20S8.jpg)
+
+## BF16
+
+The higher quant model looks just better, the penality has shrunk a lot with ROCm 10.2
+
+### LORA = 1.0 Steps = 4 Time = 5.84s
+
+![](/images/Moss%20Image/Moss%20BF16%20LORA%2010%20S4.jpg)
+
+### LORA = 0.9 Steps = 6 Time = 7.76s
+
+![](/images/Moss%20Image/Moss%20BF16%20LORA%2009%20S6.jpg)
+
+### LORA = 0.7 Steps = 8 Time = 9.09s
+
+![](/images/Moss%20Image/Moss%20BF16%20LORA%2007%20S8.jpg)
+
+
 # TODO
 
