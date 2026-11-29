@@ -65,7 +65,17 @@ ROCm is useless at Conv3D, which makes a big difference on the VAE Decode stages
 
 # INSTALLATION
 
-## INSTALLATION WSL
+## INSTALLATION PORTABLE (what I use now)
+
+At some point AMD took ComfyUI somewhat more seriously, and contributes to make a portable version.
+
+This is fairly easy to run, download the zip, expand it, and run the scripts and it will start and diffuse.
+
+You still need to do some work to install the manager, and add extensions to the scripts since the defaults will make the driver crash if you vaguely push it. ROCm is still brittle and incompetently made it needs care to run without crashing the driver or run multiple times.
+
+[INSTRUCTIONS PORTABLE](/README-PORTABLE.md)
+
+## INSTALLATION WSL (DEPRECATED)
 
 Before 2026, AMD didn't even have pytorch binaries for windows.
 
@@ -75,7 +85,7 @@ Zluda had a fork to do a translation layer that lost half performance on top of 
 
 It was incredibly brittle, with extreme limitations. I advise against using it.
 
-## INSTALLATION PIP
+## INSTALLATION PIP (DEPRECATED)
 
 In 2026-01-25 released the first binaries for pytorch. They are bad, lots of primitives still crash the drivers and are incredibly slow, lots of optimization and libraries aren't there, and never will be. But it's possible to build a pytorch environment that gets something running at some performance
 
@@ -85,16 +95,6 @@ This installation requires:
 - the ComfyUI dependencies
 
 [INSTRUCTIONS UV PIP](/README-PIP.md)
-
-## INSTALLATION PORTABLE
-
-At some point AMD took ComfyUI somewhat more seriously, and contributes to make a portable version.
-
-This is fairly easy to run, download the zip, expand it, and run the scripts and it will start and diffuse.
-
-You still need to do some work to install the manager, and add extensions to the scripts since the defaults will make the driver crash if you vaguely push it. ROCm is still brittle and incompetently made it needs care to run without crashing the driver or run multiple times.
-
-[INSTRUCTIONS PORTABLE](/README-PIP.md)
 
 # ComfyUI Improvements
 
