@@ -257,3 +257,21 @@ This works really well. It works thanks to feeding image to CLIP directly so it 
 ```
 
 </details>
+
+# Prompt Length
+
+Like Moss, Krea 2 too increase generation quality with prompt length.
+
+```
+Studio photograph. A sorrowful adult elf girl with white braided hair (left of the image). She is wearing a tattered white dress and a purple blindfold fully covering her eyes. She is kneeling at an ancient stone altar (right of the image). She is weaving a long red tapestry with embroided glowing runes atop the altar. She is wielding with expertise a bone needle with golden thread. Background is a lush field of black roses. Sunny blue sky, wind tousling her long hair.  
+```
+
+![](/images/Krea2/Krea2%20(1).jpg)
+
+
+```
+Studio photograph of a sorrowful adult elf girl with white braided hair positioned on the left side of the frame, kneeling on the ground before an ancient stone altar situated on the right. She wears a tattered white dress that appears worn and frayed at the hem, paired with a deep purple blindfold that fully covers her eyes, leaving only her face visible in profile as she gazes downward with an expression of deep melancholy. Her long white hair is tousled by a gentle wind blowing from the right, catching the sunlight against a backdrop of a lush field filled entirely with black roses stretching into the distance under a bright sunny blue sky. Atop the weathered stone altar, she is actively weaving a long red tapestry that features embroidered glowing runes shimmering with an ethereal light. In her hands, she wields a large bone needle with expert precision, guiding a strand of golden thread through the heavy red fabric to add another luminous symbol to the growing design. The scene is illuminated by natural sunlight streaming from above and slightly to the left, casting soft shadows across the stone altar and highlighting the texture of the tattered dress and the smooth surface of the bone needle. The composition balances the solitary figure on the left with the imposing altar on the right, creating a sense of quiet devotion amidst the dark floral landscape. The overall atmosphere is one of serene sorrow and mystical craftsmanship, with the vibrant red of the tapestry and the golden thread providing stark contrast to the white dress, purple blindfold, and black rose field.
+```
+
+![](/images/Krea2/Krea2%20INT8%20Long%20Prompt.png)
+
