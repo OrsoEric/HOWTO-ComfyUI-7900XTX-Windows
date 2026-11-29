@@ -280,12 +280,14 @@ Qwen Edit 2511 Relies on an older Qwen 2.5 LLM as CLIP
 
 ![](/images/Moss%20Image/Moss_Turbo.jpg)
 
-| MODEL | CLIP | VAE | LoRa | Prompt Enchancer First [s] / Repeat [s]| No Prompt Enchancer First [s] / Repeat [s] | NOTE |
-|-|-|-|-|-|-|-|
-| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | - | - / 44.34 | - / 35.77 | ComfyUI Template is unstable like Ideogram |
-| INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 10.74 | 11.64 / 3.49 | |
-| INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | 14.08 / 9.98 | - | |
-| BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | FP32 SAFETENSOR | 4STEP | - / 20.21 | - / 9.86 | improves finer details and hand details |
+| RUNTIME | MODEL | CLIP | VAE | LoRa | Load + Prompt + Diffusion [s] | Prompt + Diffusion [s] | Load + Diffusion [s] | Diffusion [s] | NOTE |
+|-|-|-|-|-|-|-|-|-|-|
+| [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | 240M FP32 SAFETENSOR | - | - | 44.34 | - | 35.77 | ComfyUI Template is unstable like Ideogram |
+| [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | INT8 CONVROT SAFETENSOR | W4A8 SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | - | 10.74 | 11.64 | 3.49 | |
+| [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | 14.08 | 9.98 | - | - | |
+| [Portable ROCm 7.2](https://github.com/Comfy-Org/ComfyUI/releases/download/v0.46.0/ComfyUI_windows_portable_amd.7z) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | - | 20.21 | - | 9.86 | improves finer details and hand details |
+| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 360M FP32 SAFETENSOR | 4STEP | 21.21 | 13.09 | - | 5.29 |  |
+| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | BF16 SAFETENSOR | INT8 CONVROT SAFETENSOR | 240M FP32 SAFETENSOR | 4STEP | 16.52 | 10.73 | - | 3.36 |  |
 
 ### [>>>Moss Image Workflows<<<](/README-Moss.md)
 
