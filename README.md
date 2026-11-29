@@ -289,6 +289,8 @@ Stable model. Longer prompts work better.
 
 ## [Moss](https://huggingface.co/Comfy-Org/MOSS-Image)
 
+Moss with Turbo Lora is a fast model. It's not as good as Krea 2 but is much faster.
+
 ![](/images/Moss%20Image/Moss_Turbo.jpg)
 
 | RUNTIME | MODEL | CLIP | VAE | LoRa | Load + Prompt + Diffusion [s] | Prompt + Diffusion [s] | Load + Diffusion [s] | Diffusion [s] | NOTE |

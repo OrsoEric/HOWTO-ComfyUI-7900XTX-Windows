@@ -29,13 +29,15 @@
 
 ![](/workflow-png/Krea2-txt2img-gguf.png)
 
-#### FP8 SAFETENSOR
+#### FP8 INT8 SAFETENSOR
 
-![](/workflow-png/Krea2-txt2img-fp8-safetensor.png)
+![](/workflow-png/Krea2-txt2img-safetensor.png)
 
 #### INT8 CONVROT
 
 Right now (2026-08-01) doesn't work under windows ROCm it crashes the runtime
+
+2026-11-29 still doesn't work even with ROCm 10.2 other conrot work fine
 
 ![](/workflow-png/Krea2-txt2img-int8-convrot-safetensor.png)
 
