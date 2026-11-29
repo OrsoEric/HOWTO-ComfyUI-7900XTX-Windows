@@ -305,6 +305,15 @@ Moss with Turbo Lora is a fast model. It's not as good as Krea 2 but is much fas
 
 ### [>>>Moss Image Workflows<<<](/README-Moss.md)
 
+
+## Qwen Image 2.1 Edit
+
+![](/images/QwenImageEdit21/QwenImageEdit21.jpg)
+
+| RUNTIME | MODEL | CLIP | VAE | LoRa  | Load + Diffusion [s] | Diffusion [s] | NOTE |
+|-|-|-|-|-|-|-|-|
+| [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | 659M BF16 SAFETENSOR | - | - | 34.19 |  |
+
 ## Minimax 3 Music
 
 ![](workflow-png/MinimaxMusic3-txt2audio-safetensor-fp16.png)
