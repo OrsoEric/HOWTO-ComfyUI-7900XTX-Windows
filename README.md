@@ -306,7 +306,7 @@ Moss with Turbo Lora is a fast model. It's not as good as Krea 2 but is much fas
 ### [>>>Moss Image Workflows<<<](/README-Moss.md)
 
 
-## Qwen Image 2.1 Edit
+## [Qwen Image 2.1 Edit](/README-QwenEdit21.md)
 
 ![](/images/QwenImageEdit21/QwenImageEdit21.jpg)
 
