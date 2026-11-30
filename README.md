@@ -314,6 +314,15 @@ Moss with Turbo Lora is a fast model. It's not as good as Krea 2 but is much fas
 |-|-|-|-|-|-|-|-|
 | [ROCm 10.2](https://stable.repo.amd.com/rocm/core/whl-next/rocm-sdk-device-gfx1100/) | INT8 CONVROT SAFETENSOR | INT8 CONVROT SAFETENSOR | 659M BF16 SAFETENSOR | - | - | 34.19 |  |
 
+## [Flux 3 Klein Edit](/README-Flux3-Klein-Edit.md)
+
+![](/images/Flux%203%20Klein/Flux%203%20Kelin%20Edit%20extract%20character.jpg)
+
+| Runtime | Model | Clip | VAE | Resolution | Steps | Diffusion Time [s] | NOTES |
+|-|-|-|-|-|-|-|-|
+| ROCm 10.2 | 5.6B INT8CR | 4B FP8 | FP32 | 1MP | 50 | 127 | way too many steps |
+| ROCm 10.2 | 5.6B INT8CR | 4B FP8 | FP32 | 1.5MP | 15 | 71.42s  | |
+
 ## Minimax 3 Music
 
 ![](workflow-png/MinimaxMusic3-txt2audio-safetensor-fp16.png)
